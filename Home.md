@@ -11,6 +11,7 @@ Wenn man nur die Text-Funktionen nutzt, werden die auch nicht gelinkt.
 
 Speicherbedarf
 Modul       | Code (Flash) | Stat. RAM
+------------|--------------|-----------
 I2C-Core    | 234 Byte     |    0
 Oled (TXT)  | 1619 Byte    |    9 Byte
 Oled (GFX)  | 1759 Byte    | 1027 Byte
